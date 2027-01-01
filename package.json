@@ -55,6 +55,9 @@
     "html-to-text": "^10.0.1",
     "mime-types": "^3.0.2"
   },
+  "overrides": {
+    "htmlparser2": "11.0.0"
+  },
   "devDependencies": {
     "@types/html-to-text": "^9.0.4",
     "@types/mime-types": "^3.0.1",
